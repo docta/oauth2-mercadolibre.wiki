@@ -8,7 +8,8 @@ $ composer require docta/oauth2-mercadolibre
 
 ## Usage
 
-Usage is the same as [OAuth 2.0 Client](https://github.com/thephpleague/oauth2-client), using `\Docta\MercadoLibre\OAuth2\Client\Provider` as the provider.
+Usage is the same as [OAuth 2.0 Client](https://github.com/thephpleague/oauth2-client),
+using `\Docta\MercadoLibre\OAuth2\Client\Provider` as the provider.
 
 ### Authorization Code Grant
 
@@ -88,5 +89,43 @@ if (!isset($_GET['code'])) {
         exit($e->getMessage());
 
     }
+}
+```
+
+### Refreshing a Token
+
+```php
+$provider = new \Docta\MercadoLibre\OAuth2\Client\Provider([
+    'authSite'     => '{mercadolibre-auth-site}',
+    'clientId'     => '{mercadolibre-client-id}',
+    'clientSecret' => '{mercadolibre-client-secret}',
+    'redirectUri'  => 'https://example.com/oauth'
+]);
+
+/**
+ * Keep in mind that the function `getStoredToken` is not part of this provider,
+ * but is a function that you must create and may vary in each project, since it
+ * can be stored in databases, cookies, sessions, files, etc.
+ */
+$storedToken = getStoredToken();
+
+/**
+ * Verify if the stored token has expired.
+ */
+if ($storedToken->hasExpired()) {
+
+    /**
+     * If the stored token has expired, then you request a new one.
+     */
+    $newToken = $provider->getAccessToken('refresh_token', [
+        'refresh_token' => $storedToken->getRefreshToken()
+    ]);
+
+    /**
+     * From here you will have to purge the old token and store the new
+     * token in the way and at the place it seems most convenient. Note that
+     * the `storeToken` function is also not a function of this provider.
+     */
+    storeToken($newToken);
 }
 ```
