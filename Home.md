@@ -6,12 +6,64 @@ Via [Composer](https://getcomposer.org/)
 $ composer require docta/oauth2-mercadolibre
 ```
 
+## Configure
+
+This provider has four required options and does not use any other option.
+Not declaring any of these options implies the throwing of an exception.
+
+```php
+$provider = new \Docta\MercadoLibre\OAuth2\Client\Provider([
+    'authSite'     => '{mercadolibre-auth-site}',
+    'clientId'     => '{mercadolibre-client-id}',
+    'clientSecret' => '{mercadolibre-client-secret}',
+    'redirectUri'  => 'https://example.com/oauth'
+]);
+```
+
+- **`authSite`** corresponds to the country in which you registered your
+application. Depending on which country you have registered the application, it
+will also depend on the authorization url that this provider will use. For
+example, if the application was registered for Argentina, the value of
+`authSite` must be `MLA`; and consequently, the service provider will use the
+following url: `https://auth.mercadolibre.com.ar`
+
+```php
+/**
+ * The keys of this array are the only values allowed by `authSite`.
+ */
+$authSites = [
+    'MLA' => 'https://auth.mercadolibre.com.ar', // Argentina 
+    'MLB' => 'https://auth.mercadolivre.com.br', // Brasil
+    'MCO' => 'https://auth.mercadolibre.com.co', // Colombia
+    'MCR' => 'https://auth.mercadolibre.com.cr', // Costa Rica
+    'MEC' => 'https://auth.mercadolibre.com.ec', // Ecuador
+    'MLC' => 'https://auth.mercadolibre.cl',     // Chile
+    'MLM' => 'https://auth.mercadolibre.com.mx', // Mexico
+    'MLU' => 'https://auth.mercadolibre.com.uy', // Uruguay
+    'MLV' => 'https://auth.mercadolibre.com.ve', // Venezuela
+    'MPA' => 'https://auth.mercadolibre.com.pa', // Panama
+    'MPE' => 'https://auth.mercadolibre.com.pe', // Peru
+    'MPT' => 'https://auth.mercadolibre.com.pt', // Prtugal
+    'MRD' => 'https://auth.mercadolibre.com.do'  // Dominicana
+];
+```
+
+- **`clientId`** and **`clientSecret`** are two values that you will get when
+registering your application in MercadoLibre and they appear as `App ID` and
+`Secret key` respectively. To register your application, you must access to
+http://applications.mercadolibre.com
+
+- **`redirectUri`** is the url to which the user will be redirected after
+authenticating at MercadoLibre and granting the necessary permissions.
+In this url we will receive the code that we will then exchange for a token.
+Below is an example.
+
 ## Usage
 
 Usage is the same as [OAuth 2.0 Client](https://github.com/thephpleague/oauth2-client),
 using `\Docta\MercadoLibre\OAuth2\Client\Provider` as the provider.
 
-### Authorization Code Grant
+### Authorization code grant
 
 ```php
 $provider = new \Docta\MercadoLibre\OAuth2\Client\Provider([
@@ -92,7 +144,7 @@ if (!isset($_GET['code'])) {
 }
 ```
 
-### Refreshing a Token
+### Refresh a token
 
 ```php
 $provider = new \Docta\MercadoLibre\OAuth2\Client\Provider([
