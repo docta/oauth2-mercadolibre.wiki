@@ -1,3 +1,13 @@
+## Requirements
+
+The following versions of PHP are supported.
+
+- PHP 5.6
+- PHP 7.0
+- PHP 7.1
+- PHP 7.2
+- HHVM
+
 ## Install
 
 Via [Composer](https://getcomposer.org/)
@@ -201,3 +211,5 @@ In short, the authentication process of MercadoLibre through OAuth2, is as follo
 - [MercadoLibre Developers / Support](http://developers.mercadolibre.com/support/)
 - [MercadoLibre Developers / Facebook](https://www.facebook.com/DevelopersMercadoLibre/)
 - [MercadoLibre Developers / Twitter](https://twitter.com/MeliDevelopers)
+- [League OAuth 2.0 Client / Website](http://oauth2-client.thephpleague.com/)
+- [League OAuth 2.0 Client / Repository](https://github.com/thephpleague/oauth2-client)
