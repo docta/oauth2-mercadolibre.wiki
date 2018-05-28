@@ -1,0 +1,1 @@
+OAuth2 provider developed by [Lucas Banegas](https://github.com/lucascono)
