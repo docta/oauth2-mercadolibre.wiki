@@ -211,5 +211,6 @@ In short, the authentication process of MercadoLibre through OAuth2, is as follo
 - [MercadoLibre Developers / Support](http://developers.mercadolibre.com/support/)
 - [MercadoLibre Developers / Facebook](https://www.facebook.com/DevelopersMercadoLibre/)
 - [MercadoLibre Developers / Twitter](https://twitter.com/MeliDevelopers)
-- [League OAuth 2.0 Client / Website](http://oauth2-client.thephpleague.com/)
-- [League OAuth 2.0 Client / Repository](https://github.com/thephpleague/oauth2-client)
+- [MercadoLibre Provider / Packagist](https://packagist.org/packages/docta/oauth2-mercadolibre)
+- [PHP League's OAuth 2.0 Client / Website](http://oauth2-client.thephpleague.com/)
+- [PHP League's OAuth 2.0 Client / Repository](https://github.com/thephpleague/oauth2-client)
