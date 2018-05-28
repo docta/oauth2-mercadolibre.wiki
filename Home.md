@@ -30,6 +30,7 @@ following url: `https://auth.mercadolibre.com.ar`
 ```php
 /**
  * The keys of this array are the only values allowed by `authSite`.
+ * Example: for an application registered in Argentina you must use 'MLA'
  */
 $authSites = [
     'MLA' => 'https://auth.mercadolibre.com.ar', // Argentina 
@@ -43,7 +44,7 @@ $authSites = [
     'MLV' => 'https://auth.mercadolibre.com.ve', // Venezuela
     'MPA' => 'https://auth.mercadolibre.com.pa', // Panama
     'MPE' => 'https://auth.mercadolibre.com.pe', // Peru
-    'MPT' => 'https://auth.mercadolibre.com.pt', // Prtugal
+    'MPT' => 'https://auth.mercadolibre.com.pt', // Portugal
     'MRD' => 'https://auth.mercadolibre.com.do'  // Dominicana
 ];
 ```
