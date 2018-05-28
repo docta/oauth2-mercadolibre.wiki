@@ -182,3 +182,9 @@ if ($storedToken->hasExpired()) {
     storeToken($newToken);
 }
 ```
+
+## Server side flow
+
+In short, the authentication process of MercadoLibre through OAuth2, is as follows:
+
+![Server-Side Flow](http://mercadolibredevsite.s3.amazonaws.com/wp-content/uploads/2016/03/09145343/Flujo_ServerSide_eng.jpg)
