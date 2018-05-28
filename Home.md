@@ -201,6 +201,8 @@ In short, the authentication process of MercadoLibre through OAuth2, is as follo
 
 ## Other useful resources
 
+- [MercadoLibre Provider / API](https://docta.github.io/oauth2-mercadolibre)
+- [MercadoLibre Provider / Packagist](https://packagist.org/packages/docta/oauth2-mercadolibre)
 - [MercadoLibre Applications](http://applications.mercadolibre.com/)
 - [MercadoLibre App Store](https://appstore.mercadolibre.com/)
 - [MercadoLibre Developers](http://developers.mercadolibre.com/)
@@ -211,6 +213,5 @@ In short, the authentication process of MercadoLibre through OAuth2, is as follo
 - [MercadoLibre Developers / Support](http://developers.mercadolibre.com/support/)
 - [MercadoLibre Developers / Facebook](https://www.facebook.com/DevelopersMercadoLibre/)
 - [MercadoLibre Developers / Twitter](https://twitter.com/MeliDevelopers)
-- [MercadoLibre Provider / Packagist](https://packagist.org/packages/docta/oauth2-mercadolibre)
 - [PHP League's OAuth 2.0 Client / Website](http://oauth2-client.thephpleague.com/)
 - [PHP League's OAuth 2.0 Client / Repository](https://github.com/thephpleague/oauth2-client)
