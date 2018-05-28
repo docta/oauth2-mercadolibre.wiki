@@ -188,3 +188,16 @@ if ($storedToken->hasExpired()) {
 In short, the authentication process of MercadoLibre through OAuth2, is as follows:
 
 ![Server-Side Flow](http://mercadolibredevsite.s3.amazonaws.com/wp-content/uploads/2016/03/09145343/Flujo_ServerSide_eng.jpg)
+
+## Other useful resources
+
+- [MercadoLibre Applications](http://applications.mercadolibre.com/)
+- [MercadoLibre App Store](https://appstore.mercadolibre.com/)
+- [MercadoLibre Developers](http://developers.mercadolibre.com/)
+- [MercadoLibre Developers / Getting started](http://developers.mercadolibre.com/getting-started/)
+- [MercadoLibre Developers / API Docs](http://developers.mercadolibre.com/api-docs/)
+- [MercadoLibre Developers / Tools](http://developers.mercadolibre.com/tools/)
+- [MercadoLibre Developers / Community](http://developers.mercadolibre.com/community/)
+- [MercadoLibre Developers / Support](http://developers.mercadolibre.com/support/)
+- [MercadoLibre Developers / Facebook](https://www.facebook.com/DevelopersMercadoLibre/)
+- [MercadoLibre Developers / Twitter](https://twitter.com/MeliDevelopers)
